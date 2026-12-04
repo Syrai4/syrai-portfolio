@@ -127,7 +127,7 @@ const pages = [
   { nav: 'Cover & Introduction', tag: 'THE OPENING NOTE', title: portfolioTitle, color: '#ffacd0', fields: [], photos: ['Me playing the best sport ever', 'I like to take pictures sometimes.', 'Bloomberg event.'] },
   { nav: 'Educational Journey', tag: 'THE LEARNING YEARS', title: 'My Educational Journey', color: '#d9c5ff', fields: ['Schools & degrees', 'Academic achievements', 'Education milestones'], photos: ['BMCC SGA group photo.', 'Me and friends at a hackathon.'] },
   { nav: 'Career & Experience', tag: 'THE WORK EDIT', title: 'Career & Professional Experience', color: '#ffbdcf', fields: ['Internships · dates & details', 'Jobs · dates & details', 'Professional experiences · dates & details', 'Skills'], photos: [] },
-  { nav: 'Projects & Community', tag: 'THE IMPACT EDIT', title: 'Projects, Leadership & Community', color: '#d9c5ff', fields: ['Technology projects', 'Leadership roles', 'Volunteering', 'Community service'], photos: [] },
+  { nav: 'Projects & Community', tag: 'THE IMPACT EDIT', title: 'Projects, Leadership & Community', color: '#d9c5ff', fields: ['Technology projects', 'Leadership roles', 'Volunteering', 'Community service', 'Memberships & Affiliations'], photos: [] },
   { nav: 'Milestones & Goals', tag: 'THE NEXT CHAPTER', title: 'Personal Milestones & Future Goals', color: '#ffd1ae', fields: ['Personal accomplishments', 'Growth & lessons learned', 'Important memories', 'Future aspirations'], photos: ['Received my color stack swag!', 'Email I recived about getting in to the amazing color stack program.', 'Me at a security intergry event at micrsoft headquarters in time square.'] },
 ] 
 const num = (n: number) => String(n + 1).padStart(2, '0')
