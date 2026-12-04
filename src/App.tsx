@@ -44,6 +44,10 @@ const sectionCopy: Record<string, string> = {
  '3-3': `In 2024, I participated in the CUNY Hackathon as part of a team developing CityFixer, a project designed to help communities report local issues.
 
   I contributed to a project that brought together Java, Swift, APIs, GPS, mapping technologies, and machine learning concepts. The experience allowed me to collaborate with others, apply technical skills, and explore how technology can address real-world community challenges.`,
+  
+  '3-4': `I am proud to be affiliated with organizations that support the growth, advancement, and representation of underrepresented individuals in technology.
+
+   I am a member of ColorStack, Rewriting the Code, and the National Society of Black Engineers (NSBE). Through these communities, I look forward to connecting with other students and professionals, accessing opportunities for growth, and continuing to develop as a future technology professional.`,
 
   '4-0': `One of my proudest milestones is becoming a college graduate and earning my Associate Degree in Computer Network Technology from BMCC. As a first-generation college student, reaching this milestone represents years of hard work, determination, and growth.`,
 
@@ -95,6 +99,7 @@ const images: Record<string, { src: string; alt: string; position?: string }> = 
   src: '/images/P&C(2).jpg',
   alt: 'Community service photo',
 },
+
 '4-0': {
   src: '/images/PM(2).jpg',
   alt: 'Personal milestone photo',
@@ -115,14 +120,14 @@ const images: Record<string, { src: string; alt: string; position?: string }> = 
 const contact = {
   email: 'syraip4@gmail.com',
   linkedin: 'https://www.linkedin.com/in/syrai-pierre/',
-  github: 'https://github.com/syraip4',
+  github: 'https://github.com/syrai4',
 };
 
 const pages = [
   { nav: 'Cover & Introduction', tag: 'THE OPENING NOTE', title: portfolioTitle, color: '#ffacd0', fields: [], photos: ['Me playing the best sport ever', 'I like to take pictures sometimes.', 'Bloomberg event.'] },
   { nav: 'Educational Journey', tag: 'THE LEARNING YEARS', title: 'My Educational Journey', color: '#d9c5ff', fields: ['Schools & degrees', 'Academic achievements', 'Education milestones'], photos: ['BMCC SGA group photo.', 'Me and friends at a hackathon.'] },
   { nav: 'Career & Experience', tag: 'THE WORK EDIT', title: 'Career & Professional Experience', color: '#ffbdcf', fields: ['Internships · dates & details', 'Jobs · dates & details', 'Professional experiences · dates & details', 'Skills'], photos: ['Me at soundcloud headquaters in Tribeca,NY.', 'My professional headshot, which is displayed on my linkedin.'] },
-  { nav: 'Projects & Community', tag: 'THE IMPACT EDIT', title: 'Projects, Leadership & Community', color: '#d9c5ff', fields: ['Technology projects', 'Leadership roles', 'Volunteering', 'Community service'], photos: ['Attended a womens history event, met some amazing leaders.', 'Me at the same event.', 'Me recruiting memebers for the computer programming club at BMCC.'] },
+  { nav: 'Projects & Community', tag: 'THE IMPACT EDIT', title: 'Projects, Leadership & Community', color: '#d9c5ff', fields: ['Technology projects', 'Leadership roles', 'Volunteering', 'Community service'], photos: [] },
   { nav: 'Milestones & Goals', tag: 'THE NEXT CHAPTER', title: 'Personal Milestones & Future Goals', color: '#ffd1ae', fields: ['Personal accomplishments', 'Growth & lessons learned', 'Important memories', 'Future aspirations'], photos: ['Received my color stack swag!', 'Email I recived about getting in to the amazing color stack program.', 'Me at a security intergry event at micrsoft headquarters in time square.'] },
 ] 
 const num = (n: number) => String(n + 1).padStart(2, '0')
