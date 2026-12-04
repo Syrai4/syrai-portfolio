@@ -1,0 +1,10 @@
+{
+  "description": "Create a personalized, magazine-style portfolio to showcase your education, career, projects, milestones, and future goals with editable text and photo placeholders.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
